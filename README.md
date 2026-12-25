@@ -221,6 +221,10 @@ If a helper doesn't exist in Home Assistant, its toggle simply has no effect; th
 - **No Data Showing**: Verify that the entity IDs in `public/overlay-config.json` match your Home Assistant entity IDs.
 - **No Video**: Allow camera access for the page in the browser; the overlay retries every few seconds.
 
+## Author
+
+Made by [Janis Walliser (PhyberApex)](https://phyberapex.de).
+
 ## License
 
 MIT License - See LICENSE file for details.
